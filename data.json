@@ -6755,6 +6755,62 @@
           }
         ]
       }
+    },
+    "song-you-are-my-sunshine": {
+      "type": "song",
+      "title": "You Are My Sunshine",
+      "artist": "Jimmie Davis",
+      "year": 1940,
+      "seconds": 120,
+      "cats": [
+        "Sing-Along Favorites",
+        "Moon, Sun & Sky",
+        "Country & Western"
+      ],
+      "facts": [
+        "Jimmie Davis, who recorded it in 1940, later became the governor of Louisiana, twice.",
+        "It’s one of Louisiana’s official state songs.",
+        "Most people know the happy chorus, but the verses tell a sad story about a lost love."
+      ],
+      "listen": [
+        "Listen for the weather. What color are the skies?",
+        "Listen for the dream at the very start."
+      ],
+      "ask": [
+        "Who used to sing this song to you, or who did you sing it to?",
+        "Who is your sunshine?",
+        "What do you like to do on a sunny day?"
+      ],
+      "lyrics": "The other night dear, as I lay sleeping\nI dreamed I held you in my arms\nWhen I awoke, dear, I was mistaken\nSo I bowed my head and I cried\n\n[Chorus]\nYou are my sunshine, my only sunshine\nYou make me happy when skies are gray\nYou’ll never know, dear, how much I love you\nPlease don’t take my sunshine away\n\nI’ve always loved you and made you happy\nAnd nothing else could come between\nBut now you’ve left me to love another\nYou have shattered all of my dreams\n\n[Chorus]\nYou are my sunshine, my only sunshine\nYou make me happy when skies are gray\nYou’ll never know, dear, how much I love you\nPlease don’t take my sunshine away",
+      "updatedAt": "2026-11-13T22:25:54.000Z"
+    },
+    "song-when-the-saints-go-marching-in": {
+      "type": "song",
+      "title": "When the Saints Go Marching In",
+      "artist": "Louis Armstrong",
+      "year": 1938,
+      "seconds": 100,
+      "cats": [
+        "Sing-Along Favorites",
+        "Feel-Good",
+        "Old Favorites"
+      ],
+      "facts": [
+        "It started out as a church spiritual. Nobody knows who first wrote it.",
+        "Louis Armstrong’s 1938 recording made it a jazz favorite all over the world.",
+        "In New Orleans, brass bands play it on parades, and it’s the football team’s song too."
+      ],
+      "listen": [
+        "Listen for the sun, and then for the trumpet.",
+        "Listen for “I want to be in that number.”"
+      ],
+      "ask": [
+        "Have you ever marched in a parade, or watched one go by?",
+        "Did you ever sing in a church choir?",
+        "Have you ever been to New Orleans?"
+      ],
+      "lyrics": "Oh, when the saints go marchin' in\nWhen the saints go marching in\nLord I want to be in that number\nWhen the saints go marchin' in\n\nNow when the sun refuse to shine\nWhen that sun refuses to shine\nOh, I wanna be in that number\nWhen the sun refuse to shine\n\nNow when that horn begins to blow\nWhen that trumpet begins to blow\nOh I know wanna be in that number, yeah\nWhen that horn begins to blow",
+      "updatedAt": "2026-11-13T22:25:54.000Z"
     }
   }
 }
