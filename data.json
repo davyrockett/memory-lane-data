@@ -5088,7 +5088,7 @@
         "What would you wish for on a star?"
       ],
       "lyrics": "Somewhere over the rainbow,\nWay up high\nThere's a land that I heard of,\nOnce in a lullaby\n\nSomewhere over the rainbow,\nSkies are blue\nAnd the dreams that you dare to dream\nReally do come true\n\nSomeday I'll wish upon a star\nAnd wake up where the clouds are far behind me\nWhere troubles melt like lemon drops\nAway above the chimney tops\nThat's where you'll find me\n\nSomewhere over the rainbow,\nBluebirds fly\nBirds fly over the rainbow,\nWhy then, oh, why can't I?\n\nIf happy little bluebirds fly beyond the rainbow,\nWhy, oh why can't I?",
-      "updatedAt": "2026-11-14T01:23:50.007Z",
+      "updatedAt": "2026-11-14T01:23:55.071Z",
       "capo": "4",
       "chart": {
         "pages": [
@@ -5208,6 +5208,94 @@
                   1063,
                   662,
                   1061
+                ]
+              },
+              {
+                "k": "pen",
+                "c": "#D93025",
+                "w": 5,
+                "p": [
+                  633,
+                  1033,
+                  632,
+                  1028,
+                  636,
+                  1004,
+                  639,
+                  995,
+                  639,
+                  1000,
+                  641,
+                  1000,
+                  641,
+                  998,
+                  644,
+                  997,
+                  644,
+                  995,
+                  650,
+                  1010,
+                  654,
+                  1031,
+                  657,
+                  1039,
+                  662,
+                  1040,
+                  662,
+                  1037
+                ]
+              },
+              {
+                "k": "pen",
+                "c": "#D93025",
+                "w": 5,
+                "p": [
+                  636,
+                  1018,
+                  633,
+                  1019,
+                  650,
+                  1019
+                ]
+              },
+              {
+                "k": "pen",
+                "c": "#D93025",
+                "w": 5,
+                "p": [
+                  662,
+                  1000,
+                  660,
+                  1000,
+                  665,
+                  998,
+                  674,
+                  998,
+                  675,
+                  995
+                ]
+              },
+              {
+                "k": "pen",
+                "c": "#D93025",
+                "w": 5,
+                "p": [
+                  675,
+                  997,
+                  675,
+                  995,
+                  677,
+                  995,
+                  677,
+                  997,
+                  675,
+                  998,
+                  675,
+                  1018,
+                  677,
+                  1019,
+                  678,
+                  1016
                 ]
               }
             ]
