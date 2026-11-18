@@ -6229,9 +6229,10 @@
         "Elvis",
         "The Beatles",
         "Movies & Shows",
-        "Old Favorites"
+        "Old Favorites",
+        "Holidays"
       ],
-      "updatedAt": "2026-10-15T20:11:17.224146+00:00"
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00"
     },
     "song-la-bamba": {
       "title": "La Bamba",
@@ -6962,6 +6963,1209 @@
       ],
       "lyrics": "Oh, when the saints go marchin' in\nWhen the saints go marching in\nLord I want to be in that number\nWhen the saints go marchin' in\n\nNow when the sun refuse to shine\nWhen that sun refuses to shine\nOh, I wanna be in that number\nWhen the sun refuse to shine\n\nNow when that horn begins to blow\nWhen that trumpet begins to blow\nOh I wanna be in that number, yeah\nWhen that horn begins to blow",
       "updatedAt": "2026-11-13T22:34:50.000Z"
+    },
+    "song-blue-christmas": {
+      "type": "song",
+      "title": "Blue Christmas",
+      "artist": "Elvis Presley",
+      "year": 1957,
+      "seconds": 100,
+      "cats": [
+        "Holidays",
+        "Elvis"
+      ],
+      "facts": [
+        "Elvis sang it on his first Christmas album, in 1957.",
+        "Country singer Ernest Tubb had a hit with it first, in 1950.",
+        "The high “oo-oo” behind Elvis was sung by Millie Kirkham."
+      ],
+      "listen": [
+        "Listen for the colors: blue, red, green and white.",
+        "Listen for the snowflakes."
+      ],
+      "ask": [
+        "What colors were your Christmas decorations?",
+        "Who do you most like to spend the holidays with?",
+        "Did you ever have a white Christmas?"
+      ],
+      "lyrics": "I'll have a blue Christmas without you\nI'll be so blue just thinking about you\nDecorations of red on a green Christmas tree\nWon't be the same dear, if you're not here with me\n\nAnd when those blue snowflakes start falling\nThat's when those blue memories start calling\nYou'll be doing all right, With your Christmas of white\nBut I'll have a blue, blue, blue, blue Christmas",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-blue-christmas-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.1913,
+                0.2092
+              ],
+              [
+                0.2245,
+                0.273
+              ],
+              [
+                0.2883,
+                0.3367
+              ],
+              [
+                0.3495,
+                0.4005
+              ],
+              [
+                0.4133,
+                0.4362
+              ],
+              [
+                0.5026,
+                0.5204
+              ],
+              [
+                0.5357,
+                0.5842
+              ],
+              [
+                0.5995,
+                0.6454
+              ],
+              [
+                0.6582,
+                0.7066
+              ],
+              [
+                0.7194,
+                0.7423
+              ]
+            ],
+            "trim": [
+              0.1217,
+              0.1763,
+              0.885,
+              0.7573
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1854,
+            "b": 0.4382
+          },
+          {
+            "a": 0.4974,
+            "b": 0.7464
+          }
+        ]
+      }
+    },
+    "song-feliz-navidad": {
+      "type": "song",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "year": 1970,
+      "seconds": 80,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "José Feliciano wrote it in 1970, missing his family in Puerto Rico.",
+        "“Feliz Navidad, próspero año y felicidad” means “Merry Christmas, a prosperous year and happiness.”",
+        "Half of it is in Spanish and half in English, so everyone can sing along."
+      ],
+      "listen": [
+        "Listen for “Feliz Navidad”: it means “Merry Christmas.”",
+        "Listen for “from the bottom of my heart.”"
+      ],
+      "ask": [
+        "Can you say Merry Christmas in another language?",
+        "What special foods did your family make for the holidays?",
+        "What would you wish everyone for the new year?"
+      ],
+      "lyrics": "Feliz Navidad, Feliz Navidad\nFeliz Navidad, Próspero año y felicidad\n\nI wanna wish you a merry Christmas\nI wanna wish you a merry Christmas\nI wanna wish you a merry Christmas\nFrom the bottom of my heart",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-feliz-navidad-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.2194,
+                0.2372
+              ],
+              [
+                0.25,
+                0.2704
+              ],
+              [
+                0.2832,
+                0.301
+              ],
+              [
+                0.3138,
+                0.3393
+              ],
+              [
+                0.3776,
+                0.4974
+              ]
+            ],
+            "trim": [
+              0.125,
+              0.2044,
+              0.8417,
+              0.5124
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.2132,
+            "b": 0.341
+          },
+          {
+            "a": 0.3722,
+            "b": 0.4996
+          }
+        ]
+      }
+    },
+    "song-frosty-the-snowman": {
+      "type": "song",
+      "title": "Frosty the Snowman",
+      "artist": "Gene Autry",
+      "year": 1950,
+      "seconds": 130,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Gene Autry, the singing cowboy, recorded it in 1950, a year after his hit with Rudolph.",
+        "It was written to follow Rudolph’s success.",
+        "The cartoon came out in 1969, with Jimmy Durante telling the story."
+      ],
+      "listen": [
+        "Listen for what Frosty’s eyes were made of.",
+        "Listen for what brought Frosty to life."
+      ],
+      "ask": [
+        "Did you build snowmen when you were young?",
+        "What did you use for the snowman’s face?",
+        "What did you like to do on a snowy day?"
+      ],
+      "lyrics": "Frosty the snowman was a jolly happy soul\nWith corn cob pipe and a button nose and two eyes made out of coal\n\nFrosty the snowman is a fairy tale they say\nHe was made of snow But the children know how he came to life one day\n\nThere must have been some magic in that old silk cap they found\nFor when they placed it on his head He began to dance around\n\nFrosty the snowman was alive as he could be\nAnd the children say he could laugh and play\nJust the same as you and me\n\nFrosty the snowman knew the snow was hot that day\nSo he said lets run and have some fun\nNow before I melt away\n\nDown to the village with a broom stick in his hand\nRunning here and there all around the square\nSaying catch me if you can\n\nHe led them down the streets of town\nRight to the traffic cop\nAnd he only paused a moment when\nHe heard him holler stop\n\nFrosty the snowman had to hurry on this way\nBut he waved goodbye saying don’t you cry\nI’ll be back again some day",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-frosty-the-snowman-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.051,
+                0.1352
+              ],
+              [
+                0.1658,
+                0.2449
+              ],
+              [
+                0.2755,
+                0.2883
+              ],
+              [
+                0.2985,
+                0.3622
+              ],
+              [
+                0.3929,
+                0.4515
+              ],
+              [
+                0.4847,
+                0.4974
+              ],
+              [
+                0.5077,
+                0.5204
+              ],
+              [
+                0.5306,
+                0.5434
+              ],
+              [
+                0.574,
+                0.6378
+              ],
+              [
+                0.6684,
+                0.75
+              ],
+              [
+                0.7806,
+                0.8444
+              ]
+            ],
+            "trim": [
+              0.1217,
+              0.036,
+              0.8683,
+              0.8594
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.0468,
+            "b": 0.1369
+          },
+          {
+            "a": 0.16,
+            "b": 0.248
+          },
+          {
+            "a": 0.2711,
+            "b": 0.3642
+          },
+          {
+            "a": 0.3882,
+            "b": 0.4574
+          },
+          {
+            "a": 0.4796,
+            "b": 0.5488
+          },
+          {
+            "a": 0.5708,
+            "b": 0.64
+          },
+          {
+            "a": 0.6621,
+            "b": 0.754
+          },
+          {
+            "a": 0.7762,
+            "b": 0.8454
+          }
+        ]
+      }
+    },
+    "song-here-comes-santa-claus": {
+      "type": "song",
+      "title": "Here Comes Santa Claus",
+      "artist": "Gene Autry",
+      "year": 1947,
+      "seconds": 130,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Gene Autry got the idea riding in a Hollywood Christmas parade, hearing children shout “Here comes Santa Claus!”",
+        "He wrote it with Oakley Haldeman in 1947.",
+        "That parade was called the Santa Claus Lane Parade."
+      ],
+      "listen": [
+        "Listen for the sleigh bells: jingle jangle!",
+        "Listen for “Santa Claus Lane.”"
+      ],
+      "ask": [
+        "Did you ever go to a Christmas parade?",
+        "Did you sit on Santa’s lap as a child?",
+        "What did you leave out for Santa?"
+      ],
+      "lyrics": "Here comes Santa Claus, here comes Santa Claus,\nright down Santa Claus Lane\nVixen and Blitzen and all his reindeers\npulling on the reins\n\nBells are ringing, children singing,\nall is merry and bright\nSo hang your stockings and say your prayers, 'cause\nSanta Claus comes tonight\n\nHere comes Santa Claus, here comes Santa Claus,\nright down Santa Claus Lane\nHe's got a bag that'sfilled with toys for\nboys and girls again\n\nHear those sleigh bells jingle jangle,\noh what a beautiful sight\nSo jump in bed and cover your head,\n'cause Santa Claus comes tonight\n\nHere comes Santa Claus, here comes Santa Claus\nright down Santa Claus Lane\nHe'll come around when chimes ring out\nthat it's Christmastime again\n\nPeace on earth will come to all if\nwe just follow the light\nSo let's give thanks to the Lord above,\n'cause Santa Claus comes tonight",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-here-comes-santa-claus-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.074,
+                0.0816
+              ],
+              [
+                0.0969,
+                0.1378
+              ],
+              [
+                0.148,
+                0.1862
+              ],
+              [
+                0.2219,
+                0.2398
+              ],
+              [
+                0.273,
+                0.2857
+              ],
+              [
+                0.2959,
+                0.3852
+              ],
+              [
+                0.3954,
+                0.4643
+              ],
+              [
+                0.4949,
+                0.5867
+              ],
+              [
+                0.6199,
+                0.7117
+              ],
+              [
+                0.7423,
+                0.7577
+              ],
+              [
+                0.7679,
+                0.8342
+              ],
+              [
+                0.8673,
+                0.8827
+              ],
+              [
+                0.8929,
+                0.9592
+              ]
+            ],
+            "trim": [
+              0.1683,
+              0.059,
+              0.8483,
+              0.9742
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.0685,
+            "b": 0.2422
+          },
+          {
+            "a": 0.2669,
+            "b": 0.4653
+          },
+          {
+            "a": 0.4902,
+            "b": 0.5893
+          },
+          {
+            "a": 0.6142,
+            "b": 0.7133
+          },
+          {
+            "a": 0.7382,
+            "b": 0.8373
+          },
+          {
+            "a": 0.8622,
+            "b": 0.9613
+          }
+        ]
+      }
+    },
+    "song-jingle-bell-rock": {
+      "type": "song",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "year": 1957,
+      "seconds": 110,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Bobby Helms recorded it in 1957.",
+        "It was one of the first Christmas songs with a rock and roll beat.",
+        "It comes back on the radio every December, more than 60 years later."
+      ],
+      "listen": [
+        "Listen for “jingle horse, pick up your feet.”",
+        "Listen for “Jingle Bell Square.”"
+      ],
+      "ask": [
+        "Did you dance at Christmas parties?",
+        "What music did you play during the holidays?",
+        "Did you ever ride in a sleigh or a horse-drawn wagon?"
+      ],
+      "lyrics": "Jingle bell, jingle bell, jingle bell rock\nJingle bell swing and jingle bell ring\nSnowin' and blowin' up bushels of fun\nNow the jingle hop has begun\n\nJingle bell, jingle bell, jingle bell rock\nJingle bells chime in jingle bell time\nDancin' and prancin' in Jingle Bell Square\nIn the frosty air\n\nWhat a bright time, it's the right time\nTo rock the night away\nJingle bell time is a swell time\nTo go glidin' in a one-horse sleigh\n\nGiddy-up jingle horse, pick up your feet\nJingle around the clock\nMix and a-mingle in the jinglin' beat\nThat's the jingle bell rock",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-jingle-bell-rock-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.0791,
+                0.0944
+              ],
+              [
+                0.1071,
+                0.1505
+              ],
+              [
+                0.1633,
+                0.2066
+              ],
+              [
+                0.2168,
+                0.2347
+              ],
+              [
+                0.2474,
+                0.2628
+              ],
+              [
+                0.273,
+                0.2959
+              ],
+              [
+                0.3291,
+                0.4286
+              ],
+              [
+                0.4413,
+                0.4617
+              ],
+              [
+                0.4974,
+                0.5102
+              ],
+              [
+                0.523,
+                0.5689
+              ],
+              [
+                0.5791,
+                0.6224
+              ],
+              [
+                0.6352,
+                0.6786
+              ],
+              [
+                0.6913,
+                0.7117
+              ],
+              [
+                0.7474,
+                0.7628
+              ],
+              [
+                0.773,
+                0.8163
+              ],
+              [
+                0.8291,
+                0.8724
+              ],
+              [
+                0.8852,
+                0.9286
+              ],
+              [
+                0.9413,
+                0.9617
+              ]
+            ],
+            "trim": [
+              0.1683,
+              0.0641,
+              0.7883,
+              0.9767
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.0739,
+            "b": 0.2968
+          },
+          {
+            "a": 0.3239,
+            "b": 0.4636
+          },
+          {
+            "a": 0.4906,
+            "b": 0.7136
+          },
+          {
+            "a": 0.7406,
+            "b": 0.9636
+          }
+        ]
+      }
+    },
+    "song-jingle-bells": {
+      "type": "song",
+      "title": "Jingle Bells",
+      "artist": "James Lord Pierpont",
+      "year": 1857,
+      "seconds": 120,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "James Lord Pierpont wrote it in 1857. It was first called “One Horse Open Sleigh.”",
+        "It never mentions Christmas! It’s a song about winter sleigh rides.",
+        "In 1965 it was the first song played in space, on a little harmonica on the Gemini 6 spacecraft."
+      ],
+      "listen": [
+        "Listen for the one-horse open sleigh.",
+        "Listen for “Oh, what fun!”"
+      ],
+      "ask": [
+        "Did you ever go sledding, or on a sleigh ride?",
+        "What were winters like where you grew up?",
+        "Did anyone in your family play music at Christmas?"
+      ],
+      "lyrics": "Dashing through the snow In a one-horse open sleigh\nO'er thefields we go Laughing all the way\nBells on bob tail ring Making spirits bright\nWhat fun it is to ride and sing A sleighing song tonight!\n\n[Chorus]\nOh! Jingle bells, jingle bells, Jingle all the way.\nOh! what fun it is to ride In a one-horse open sleigh. Hey!\nJingle bells, jingle bells, Jingle all the way;\nOh! what fun it is to ride In a one-horse open sleigh.\n\nA day or two ago, The story I must tell\nI went out on the snow, And on my back I fell;\nA gent was riding by In a one-horse open sleigh,\nHe laughed as there I sprawling lie,\nBut quickly drove away. Ah!\n\nNow the ground is white Go it while you're young,\nTake the girls tonight and sing this sleighing song;\nJust get a bobtailed bay Two forty as his speed\nHitch him to an open sleigh\nAnd crack! You'll take the lead.",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-jingle-bells-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.1224,
+                0.1378
+              ],
+              [
+                0.148,
+                0.1862
+              ],
+              [
+                0.1964,
+                0.2372
+              ],
+              [
+                0.2474,
+                0.2857
+              ],
+              [
+                0.2959,
+                0.3163
+              ],
+              [
+                0.3469,
+                0.3597
+              ],
+              [
+                0.3699,
+                0.4107
+              ],
+              [
+                0.4209,
+                0.4592
+              ],
+              [
+                0.4694,
+                0.5102
+              ],
+              [
+                0.5204,
+                0.5383
+              ],
+              [
+                0.5689,
+                0.6862
+              ],
+              [
+                0.7168,
+                0.8316
+              ]
+            ],
+            "trim": [
+              0.1217,
+              0.1074,
+              0.8517,
+              0.8466
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1182,
+            "b": 0.3166
+          },
+          {
+            "a": 0.3414,
+            "b": 0.5397
+          },
+          {
+            "a": 0.5645,
+            "b": 0.6886
+          },
+          {
+            "a": 0.7134,
+            "b": 0.8373
+          }
+        ]
+      }
+    },
+    "song-let-it-snow": {
+      "type": "song",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Vaughn Monroe",
+      "year": 1945,
+      "seconds": 110,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Sammy Cahn and Jule Styne wrote it in July 1945, during a heat wave in Hollywood.",
+        "Vaughn Monroe’s record went to number one.",
+        "It never mentions Christmas: it’s a song for the whole winter."
+      ],
+      "listen": [
+        "Listen for the popcorn.",
+        "Listen for the fire."
+      ],
+      "ask": [
+        "What’s your favorite thing to do on a cold night?",
+        "Did you have a fireplace at home?",
+        "Do you like snow, or would you rather stay warm?"
+      ],
+      "lyrics": "Oh, the weather outside is frightful,\nBut thefire is so delightful,\nAnd since we've no place to go,\nLet it snow, let it snow, let it snow!\n\nIt doesn't show signs of stopping,\nAnd I brought some corn for popping;\nThe lights are turned way down low,\nLet it snow, let it snow.\n\nWhen wefinally kiss good night,\nHow I'll hate going out in the storm;\n\nBut if you really hold me tight,\nAll the way home I'll be warm.\n\nThefire is slowly dying,\nAnd, my dear, we're still good-bye-ing,\nBut as long as you love me so,\nLet it snow, let it snow, let it snow!",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-let-it-snow-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.1224,
+                0.1378
+              ],
+              [
+                0.148,
+                0.1862
+              ],
+              [
+                0.1964,
+                0.2372
+              ],
+              [
+                0.2474,
+                0.2857
+              ],
+              [
+                0.2959,
+                0.3138
+              ],
+              [
+                0.3469,
+                0.4362
+              ],
+              [
+                0.4719,
+                0.4847
+              ],
+              [
+                0.4949,
+                0.5332
+              ],
+              [
+                0.5434,
+                0.5638
+              ],
+              [
+                0.5944,
+                0.6327
+              ],
+              [
+                0.6429,
+                0.6607
+              ],
+              [
+                0.6939,
+                0.7857
+              ]
+            ],
+            "trim": [
+              0.1917,
+              0.1074,
+              0.7917,
+              0.8007
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1182,
+            "b": 0.3166
+          },
+          {
+            "a": 0.3414,
+            "b": 0.4406
+          },
+          {
+            "a": 0.4654,
+            "b": 0.5646
+          },
+          {
+            "a": 0.5894,
+            "b": 0.6638
+          },
+          {
+            "a": 0.6885,
+            "b": 0.7878
+          }
+        ]
+      }
+    },
+    "song-rudolph": {
+      "type": "song",
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "artist": "Gene Autry",
+      "year": 1949,
+      "seconds": 120,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Rudolph started as a story booklet given away by the Montgomery Ward stores in 1939.",
+        "The songwriter, Johnny Marks, was the brother-in-law of the man who made up Rudolph.",
+        "The TV special with Burl Ives as the snowman came out in 1964."
+      ],
+      "listen": [
+        "Listen for all the reindeer names.",
+        "Listen for the foggy Christmas Eve."
+      ],
+      "ask": [
+        "Can you name all of Santa’s reindeer?",
+        "Did you ever feel left out, then find your place?",
+        "Did you watch the Rudolph TV special?"
+      ],
+      "lyrics": "You know Dasher and Dancer and Prancer and Vixen\nComet and Cupid and Donner and Blitzen\nBut do you recall, The most famous reindeer of all?\n\nRudolph the Red-Nosed Reindeer, Had a very shiny nose\nAnd if you ever saw it, You would even say it glows\n\nAll of the other reindeer, Used to laugh and call him names\nThey never let poor Rudolph, Join in any reindeer games\n\nThen one foggy Christmas Eve, Santa came to say\n\"Rudolph, with your nose so bright\nWon't you guide my sleigh tonight?”\n\nThen how the reindeer loved him\nAs they shouted out with glee\n\"Rudolph the Red-Nosed Reindeer\nYou'll go down in history\"",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-rudolph-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.0255,
+                0.0408
+              ],
+              [
+                0.051,
+                0.0638
+              ],
+              [
+                0.074,
+                0.0918
+              ],
+              [
+                0.102,
+                0.1173
+              ],
+              [
+                0.1301,
+                0.1505
+              ],
+              [
+                0.2117,
+                0.2296
+              ],
+              [
+                0.2398,
+                0.2832
+              ],
+              [
+                0.2959,
+                0.3163
+              ],
+              [
+                0.3776,
+                0.4235
+              ],
+              [
+                0.4847,
+                0.5026
+              ],
+              [
+                0.5128,
+                0.5561
+              ],
+              [
+                0.5689,
+                0.6122
+              ],
+              [
+                0.625,
+                0.6454
+              ],
+              [
+                0.7066,
+                0.7245
+              ],
+              [
+                0.7347,
+                0.7806
+              ],
+              [
+                0.7908,
+                0.8138
+              ]
+            ],
+            "trim": [
+              0.1217,
+              0.0105,
+              0.895,
+              0.8288
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.0184,
+            "b": 0.1522
+          },
+          {
+            "a": 0.2069,
+            "b": 0.3181
+          },
+          {
+            "a": 0.371,
+            "b": 0.4252
+          },
+          {
+            "a": 0.4798,
+            "b": 0.6475
+          },
+          {
+            "a": 0.7023,
+            "b": 0.8142
+          }
+        ]
+      }
+    },
+    "song-santa-claus-is-coming-to-town": {
+      "type": "song",
+      "title": "Santa Claus Is Coming to Town",
+      "artist": "Eddie Cantor",
+      "year": 1934,
+      "seconds": 110,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Eddie Cantor first sang it on his radio show in 1934.",
+        "The next day, there were orders for 100,000 copies of the sheet music.",
+        "Lots of others have recorded it since, from Bing Crosby to the Jackson 5 and Bruce Springsteen."
+      ],
+      "listen": [
+        "Listen for who’s naughty and who’s nice.",
+        "Listen for when Santa can see you."
+      ],
+      "ask": [
+        "Were you good all year as a child?",
+        "What was the best present you ever got?",
+        "Did you write letters to Santa?"
+      ],
+      "lyrics": "You better watch out,\nYou better not cry,\nYou better not pout,\nI'm telling you why...\nSanta Claus is coming to town!\n\nHe's making a list,\nAnd checking it twice,\nGonnafind out,\nWho's naughty or nice.\nSanta Claus is coming to town!\n\nHe sees you when you're sleeping,\nHe knows when you're awake.\nHe knows if you've been bad or good,\nSo be good for goodness sake! Oh!",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-santa-claus-is-coming-to-town-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.0791,
+                0.0944
+              ],
+              [
+                0.1071,
+                0.125
+              ],
+              [
+                0.1352,
+                0.1505
+              ],
+              [
+                0.1633,
+                0.2066
+              ],
+              [
+                0.2168,
+                0.2628
+              ],
+              [
+                0.273,
+                0.3189
+              ],
+              [
+                0.3291,
+                0.3495
+              ],
+              [
+                0.3852,
+                0.4566
+              ],
+              [
+                0.4668,
+                0.5179
+              ],
+              [
+                0.551,
+                0.5689
+              ],
+              [
+                0.5791,
+                0.6224
+              ],
+              [
+                0.6352,
+                0.6786
+              ],
+              [
+                0.6913,
+                0.7347
+              ],
+              [
+                0.7449,
+                0.7679
+              ]
+            ],
+            "trim": [
+              0.1683,
+              0.0641,
+              0.7683,
+              0.7829
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.0739,
+            "b": 0.3525
+          },
+          {
+            "a": 0.3794,
+            "b": 0.5191
+          },
+          {
+            "a": 0.5461,
+            "b": 0.7691
+          }
+        ]
+      }
+    },
+    "song-we-wish-you-a-merry-christmas": {
+      "type": "song",
+      "title": "We Wish You a Merry Christmas",
+      "artist": "Traditional English carol",
+      "seconds": 90,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "It’s an old carol from the West Country of England.",
+        "Carolers sang it going door to door, hoping for a treat.",
+        "Figgy pudding is a steamed Christmas pudding made with figs or raisins."
+      ],
+      "listen": [
+        "Listen for the figgy pudding.",
+        "Listen for “We won’t go until we get some!”"
+      ],
+      "ask": [
+        "Did you ever go caroling?",
+        "What was your favorite Christmas dessert?",
+        "Did your family have Christmas pudding or fruitcake?"
+      ],
+      "lyrics": "We wish you a Merry Christmas\nWe wish you a Merry Christmas\nWe wish you a Merry Christmas\nAnd a Happy New Year!\n\nGood tidings we bring to you and your kin.\nGood tidings for Christmas And a Happy New Year!\n\nOh, bring us somefiggy pudding\nOh, bring us somefiggy pudding\nOh, bring us somefiggy pudding\nAnd bring it right here!\n\nWe won’t go until we get some\nWe won’t go until we get some\nWe won’t go until we get some\nSo bring it right here!",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-we-wish-you-a-merry-christmas-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.1224,
+                0.1378
+              ],
+              [
+                0.148,
+                0.1862
+              ],
+              [
+                0.1964,
+                0.2372
+              ],
+              [
+                0.2474,
+                0.2857
+              ],
+              [
+                0.2959,
+                0.3138
+              ],
+              [
+                0.3469,
+                0.3597
+              ],
+              [
+                0.3699,
+                0.4107
+              ],
+              [
+                0.4209,
+                0.4388
+              ],
+              [
+                0.4694,
+                0.5638
+              ],
+              [
+                0.5944,
+                0.6862
+              ]
+            ],
+            "trim": [
+              0.1917,
+              0.1074,
+              0.8517,
+              0.7012
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1182,
+            "b": 0.3166
+          },
+          {
+            "a": 0.3414,
+            "b": 0.4406
+          },
+          {
+            "a": 0.4654,
+            "b": 0.5646
+          },
+          {
+            "a": 0.5894,
+            "b": 0.6886
+          }
+        ]
+      }
+    },
+    "song-white-christmas": {
+      "type": "song",
+      "title": "White Christmas",
+      "artist": "Bing Crosby",
+      "year": 1942,
+      "seconds": 100,
+      "cats": [
+        "Holidays"
+      ],
+      "facts": [
+        "Irving Berlin wrote it, and Bing Crosby sang it in the 1942 movie Holiday Inn.",
+        "Bing Crosby’s record is the best-selling single of all time.",
+        "It meant a lot to soldiers far from home during World War II."
+      ],
+      "listen": [
+        "Listen for the treetops that glisten.",
+        "Listen for the sleigh bells in the snow."
+      ],
+      "ask": [
+        "Where did you spend Christmas as a child?",
+        "Did you see the movie White Christmas?",
+        "Did you send Christmas cards?"
+      ],
+      "lyrics": "I'm dreaming of a white Christmas\nJust like the ones I used to know\nWhere the treetops glisten And children listen\nTo hear sleigh bells in the snow\n\nI'm dreaming of a white Christmas\nWith every Christmas card I write\nMay your days be merry and bright\nAnd may all your Christmases be white",
+      "updatedAt": "2026-11-18T19:28:11.666254+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-white-christmas-mwmikj2q-1.png",
+            "w": 1600,
+            "h": 2092,
+            "rows": [
+              [
+                0.1735,
+                0.1862
+              ],
+              [
+                0.1964,
+                0.2372
+              ],
+              [
+                0.2474,
+                0.2628
+              ],
+              [
+                0.273,
+                0.2857
+              ],
+              [
+                0.2959,
+                0.3342
+              ],
+              [
+                0.3469,
+                0.3648
+              ],
+              [
+                0.3954,
+                0.4107
+              ],
+              [
+                0.4209,
+                0.4592
+              ],
+              [
+                0.4694,
+                0.5102
+              ],
+              [
+                0.5204,
+                0.5587
+              ],
+              [
+                0.5689,
+                0.5867
+              ]
+            ],
+            "trim": [
+              0.1917,
+              0.1585,
+              0.7917,
+              0.6017
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1678,
+            "b": 0.3662
+          },
+          {
+            "a": 0.3909,
+            "b": 0.5893
+          }
+        ]
+      }
     }
   }
 }
