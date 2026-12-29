@@ -8166,6 +8166,258 @@
           }
         ]
       }
+    },
+    "song-have-yourself-a-merry-little-christmas": {
+      "type": "song",
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Judy Garland",
+      "year": 1944,
+      "cats": [
+        "Holidays"
+      ],
+      "seconds": 120,
+      "facts": [
+        "Judy Garland sang it in the 1944 movie Meet Me in St. Louis.",
+        "The first version was so sad that Judy asked for happier words.",
+        "Frank Sinatra asked for a cheerier line in 1957. That’s how the shining star got in the song."
+      ],
+      "listen": [
+        "Listen for the shining star.",
+        "Listen for the faithful friends."
+      ],
+      "ask": [
+        "Which friends or family did you spend Christmas with?",
+        "What did you put on top of your Christmas tree?",
+        "Did you ever see Judy Garland in a movie?"
+      ],
+      "lyrics": "Have yourself a merry little Christmas;\nLet your heart be light\nFrom now on, our troubles will be out of sight.\n\nHave yourself a merry little Christmas;\nMake the Yuletide gay.\nFrom now on, our troubles will be miles away\n\nHere we are as in olden days,\nHappy golden days of yore;\nFaithful friends who are dear to us\nGather near to us once more.\n\nThrough the years we all will be together\nIf the fates allow.\nHang a shining star upon the highest bough\nAnd have yourself a merry little Christmas now",
+      "updatedAt": "2026-12-29T19:20:47.676789+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-have-yourself-a-merry-little-christmas-my93cwea-1.png",
+            "w": 1600,
+            "h": 2260,
+            "rows": [
+              [
+                0.033,
+                0.0755
+              ],
+              [
+                0.125,
+                0.1816
+              ],
+              [
+                0.2524,
+                0.309
+              ],
+              [
+                0.3797,
+                0.3844
+              ],
+              [
+                0.3962,
+                0.4363
+              ],
+              [
+                0.5071,
+                0.5118
+              ],
+              [
+                0.5212,
+                0.5637
+              ],
+              [
+                0.6344,
+                0.6934
+              ],
+              [
+                0.7618,
+                0.8184
+              ],
+              [
+                0.9269,
+                0.9316
+              ]
+            ],
+            "trim": [
+              0.035,
+              0.018,
+              0.9617,
+              0.9466
+            ]
+          },
+          {
+            "src": "charts/song-have-yourself-a-merry-little-christmas-my93cwea-2.png",
+            "w": 1600,
+            "h": 2260,
+            "rows": [
+              [
+                0.1132,
+                0.1722
+              ],
+              [
+                0.2406,
+                0.2995
+              ],
+              [
+                0.3679,
+                0.4245
+              ]
+            ],
+            "trim": [
+              0.035,
+              0.0982,
+              0.965,
+              0.4395
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.1166,
+            "b": 0.3134
+          },
+          {
+            "a": 0.3715,
+            "b": 0.5683
+          },
+          {
+            "a": 0.6263,
+            "b": 0.8231
+          },
+          {
+            "a": 1.1061,
+            "b": 1.4303
+          }
+        ]
+      }
+    },
+    "song-the-christmas-song": {
+      "type": "song",
+      "title": "The Christmas Song",
+      "artist": "Nat King Cole",
+      "year": 1946,
+      "cats": [
+        "Holidays"
+      ],
+      "seconds": 150,
+      "facts": [
+        "Mel Tormé and Bob Wells wrote it on a hot summer day in 1945, trying to think cool thoughts.",
+        "Mel Tormé was only 19 years old at the time.",
+        "Nat King Cole first recorded it in 1946, and sang it again several times over the years."
+      ],
+      "listen": [
+        "Listen for what’s roasting on the fire.",
+        "Listen for the turkey and the mistletoe."
+      ],
+      "ask": [
+        "Have you ever eaten roasted chestnuts?",
+        "What did your family cook for Christmas dinner?",
+        "Did you ever get a kiss under the mistletoe?"
+      ],
+      "lyrics": "Chestnuts roasting on an open fire,\nJack Frost nipping at your nose,\nYuletide carols being sung by a choir\nAnd folks dressed up like Eskimos.\n\nEv'rybody knows a turkey and some mistletoe\nHelp to make the season bright.\nTiny tots with their eyes all aglow\nWill find it hard to sleep tonight.\n\nThey know that Santa's on his way;\nHe's loaded lots of toys and goodies on his sleigh,\nAnd ev'ry mother's child is gonna spy\nTo see if reindeer really know how to fly.\n\nAnd so I'm offering this simple phrase\nTo kids from one to ninety-two\nAlthough it's been said many times, many ways,\n\"Merry Christmas to you.\"",
+      "updatedAt": "2026-12-29T19:21:20.805736+00:00",
+      "chart": {
+        "pages": [
+          {
+            "src": "charts/song-the-christmas-song-my93dmzv-1.png",
+            "w": 1600,
+            "h": 2071,
+            "rows": [
+              [
+                0.0567,
+                0.0799
+              ],
+              [
+                0.1108,
+                0.1186
+              ],
+              [
+                0.1469,
+                0.2139
+              ],
+              [
+                0.2629,
+                0.3428
+              ],
+              [
+                0.3763,
+                0.4588
+              ],
+              [
+                0.4923,
+                0.5696
+              ],
+              [
+                0.6057,
+                0.6856
+              ],
+              [
+                0.7191,
+                0.799
+              ],
+              [
+                0.8351,
+                0.9098
+              ],
+              [
+                0.9201,
+                0.9278
+              ]
+            ],
+            "trim": [
+              0.035,
+              0.0417,
+              0.965,
+              0.9428
+            ]
+          },
+          {
+            "src": "charts/song-the-christmas-song-my93dmzv-2.png",
+            "w": 1600,
+            "h": 2071,
+            "rows": [
+              [
+                0.0567,
+                0.1392
+              ],
+              [
+                0.1804,
+                0.2577
+              ],
+              [
+                0.3015,
+                0.3892
+              ]
+            ],
+            "trim": [
+              0.035,
+              0.0417,
+              0.9683,
+              0.4042
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "a": 0.2557,
+            "b": 0.4615
+          },
+          {
+            "a": 0.4847,
+            "b": 0.6895
+          },
+          {
+            "a": 0.7137,
+            "b": 0.9142
+          },
+          {
+            "a": 1.0504,
+            "b": 1.393
+          }
+        ]
+      }
     }
   }
 }
